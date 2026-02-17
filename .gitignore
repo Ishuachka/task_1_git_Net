@@ -1,0 +1,25 @@
+# Игнорировать папку tmp и всё внутри
+tmp/
+tmp/*
+
+# Игнорировать файлы с суффиксами _old и _backup
+*_old
+*_backup
+*_old.*
+*_backup.*
+
+# Игнорировать системные файлы Windows и Mac
+Thumbs.db
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Desktop.ini
+
+# Игнорировать вложенные мусорные файлы
+**/*_old
+**/*_backup
+**/*.old
+**/*.backup
